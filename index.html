@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAMSTER HUNTER | The boot menu for your pocket screen</title>
+<meta name="description" content="HAMSTER HUNTER: a boot menu that installs, keeps and switches apps on a pocket touch-screen device.">
+<meta property="og:title" content="HAMSTER HUNTER">
+<meta property="og:description" content="Install, keep and switch apps on your pocket screen.">
+<meta property="og:image" content="img/logo-og.jpg">
+<meta name="theme-color" content="#060f24">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+<style>
+  .hero-hh { text-align: center; padding: 56px 0 30px; }
+  .hero-hh .logo { width: min(560px, 90%); margin: 0 auto 6px; filter: drop-shadow(0 0 40px rgba(0, 229, 255, .25)); }
+  .hero-hh .tag { font: 700 1rem var(--mono); letter-spacing: .14em; color: var(--cyan); text-transform: uppercase; }
+  .hero-hh .lead { margin: 14px auto 0; }
+  .hero-hh .cta { justify-content: center; }
+  .soon { font: 700 .7rem var(--mono); background: rgba(255, 196, 0, .15); color: var(--amber); padding: 2px 8px; border-radius: 999px; margin-left: 4px; }
+  .btn[aria-disabled="true"] { opacity: .75; cursor: default; }
+  .preview { margin: 36px auto 0; max-width: 640px; }
+  .preview img { border-radius: 12px; border: 2px solid #1b2d55; image-rendering: pixelated; }
+  .preview figcaption { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+  .card .more { display: inline-block; margin-top: 12px; font-weight: 700; text-decoration: none; }
+  .nav .links { display: flex; gap: 16px; align-items: center; }
+  .menu-btn { display: none; background: none; border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 4px 10px; font-size: 1.1rem; cursor: pointer; }
+  @media (max-width: 860px) {
+    .menu-btn { display: inline-block; }
+    .nav .links { display: none; position: absolute; top: 60px; right: 4vw; flex-direction: column; gap: 4px;
+      background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+    .nav.open .links { display: flex; }
+    .nav .links a { padding: 6px 10px; display: block !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="dot"></span>HAMSTER HUNTER</a>
+    <nav class="nav" id="nav">
+      <div class="links">
+        <a href="#about"><span lang="th">คืออะไร</span><span lang="en">About</span></a>
+        <a href="#tools"><span lang="th">เครื่องมือ</span><span lang="en">Tools</span></a>
+        <a href="#order"><span lang="th">สั่งซื้อ</span><span lang="en">Order</span></a>
+        <a href="#community"><span lang="th">ชุมชน</span><span lang="en">Community</span></a>
+      </div>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+      <button class="lang-btn" id="lang-btn" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero-hh">
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="HAMSTER HUNTER logo: a hooded hamster with a cyan visor pointing forward" width="900" height="600">
+    <div class="tag" lang="th">เมนูบูตสำหรับจอพกพาของคุณ</div>
+    <div class="tag" lang="en">The boot menu for your pocket screen</div>
+    <p class="lead" lang="th">HAMSTER HUNTER ติดตั้ง เก็บ และสลับแอปบนเครื่องจอสัมผัสพกพาได้หลายตัว เปิดเครื่องแล้วเลือกได้ทันทีว่าจะเข้าแอปไหน ไม่ต้องต่อคอมพิวเตอร์แฟลชใหม่ทุกครั้ง</p>
+    <p class="lead" lang="en">HAMSTER HUNTER installs, keeps and switches several apps on a pocket touch-screen device. Pick the app you want at power-on, with no computer and no re-flashing.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://sowhat0846443335-star.github.io/hamster-buddy/">🐹 Hamster Buddy</a>
+      <span class="btn" aria-disabled="true"><span lang="th">⚡ ติดตั้งผ่านเว็บ</span><span lang="en">⚡ Web installer</span><span class="soon" lang="th">เร็วๆ นี้</span><span class="soon" lang="en">soon</span></span>
+      <span class="btn" aria-disabled="true"><span lang="th">📦 คลังแอป</span><span lang="en">📦 App catalog</span><span class="soon" lang="th">เร็วๆ นี้</span><span class="soon" lang="en">soon</span></span>
+      <span class="btn" aria-disabled="true"><span lang="th">⚙ ตั้งค่าเครื่อง</span><span lang="en">⚙ Device setup</span><span class="soon" lang="th">เร็วๆ นี้</span><span class="soon" lang="en">soon</span></span>
+    </div>
+    <figure class="preview">
+      <img src="img/app-buddy.png" alt="Hamster Buddy running on the device" width="640" height="480" loading="lazy">
+      <figcaption lang="th">แอป Hamster Buddy ติดตั้งมาพร้อมเครื่อง</figcaption>
+      <figcaption lang="en">Hamster Buddy comes pre-installed.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <h2><small lang="th">คืออะไร</small><small lang="en">About</small>
+      <span lang="th">เครื่องเดียว หลายแอป</span><span lang="en">One device, many apps</span></h2>
+    <div class="grid f3">
+      <div class="card"><div class="ico">🗂️</div>
+        <h3 lang="th">เก็บได้หลายแอป</h3><h3 lang="en">Keep several apps</h3>
+        <p lang="th">แอปที่ติดตั้งแล้วอยู่ในเครื่องพร้อมกัน แตะการ์ดแอปบนหน้าบูตเพื่อเข้าได้เลย</p>
+        <p lang="en">Installed apps stay on the device side by side. Tap an app's card on the boot screen to start it.</p></div>
+      <div class="card"><div class="ico">💾</div>
+        <h3 lang="th">ติดตั้งจาก SD หรือ Wi-Fi</h3><h3 lang="en">Install from SD or Wi-Fi</h3>
+        <p lang="th">เลือกไฟล์แอปจาก SD card หรืออัปโหลดผ่านหน้าเว็บควบคุมของเครื่องจากมือถือหรือคอม</p>
+        <p lang="en">Pick an app file from the SD card, or upload it through the device's control page from a phone or computer.</p></div>
+      <div class="card"><div class="ico">👆</div>
+        <h3 lang="th">ใช้ง่ายด้วยจอสัมผัส</h3><h3 lang="en">Touch first</h3>
+        <p lang="th">เมนูทั้งหมดแตะได้ มีปุ่มกดสำรอง และเสียงตอบรับธีม HAMSTER HUNTER</p>
+        <p lang="en">Every menu works by touch, with a hardware button as backup and HAMSTER HUNTER sound effects.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2><small lang="th">เครื่องมือ</small><small lang="en">Tools</small>
+      <span lang="th">ทุกอย่างที่ต้องใช้ อยู่ในเครื่อง</span><span lang="en">Everything you need, on the device</span></h2>
+    <div class="grid f2">
+      <div class="card"><div class="ico">🌐</div>
+        <h3 lang="th">หน้าเว็บควบคุม</h3><h3 lang="en">Web control page</h3>
+        <p lang="th">เปิดโหมด Wi-Fi บนเครื่อง แล้วเข้า <code>hamsterhunter.local</code> เพื่อจัดการไฟล์ อัปโหลดแอป และอัปเดตเครื่อง</p>
+        <p lang="en">Turn on Wi-Fi mode on the device and open <code>hamsterhunter.local</code> to manage files, upload apps and update the device.</p></div>
+      <div class="card"><div class="ico">🧰</div>
+        <h3 lang="th">จัดการพื้นที่และการตั้งค่า</h3><h3 lang="en">Storage and settings</h3>
+        <p lang="th">ลบแอปที่ไม่ใช้ ปรับความสว่าง สี เสียง และเลือกแอปที่จะเปิดอัตโนมัติ</p>
+        <p lang="en">Remove apps you don't use, set brightness, colours and sound, and choose which app starts automatically.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="alt">
+  <div class="wrap" style="text-align:center">
+    <h2><small lang="th">สั่งซื้อ</small><small lang="en">Order</small>
+      <span lang="th">เครื่อง HAMSTER HUNTER</span><span lang="en">The HAMSTER HUNTER device</span></h2>
+    <p class="sub" style="margin:0 auto 20px" lang="th">มาพร้อม HAMSTER HUNTER และแอป Hamster Buddy ติดตั้งไว้แล้ว เสียบสาย USB-C ก็ใช้ได้ทันที</p>
+    <p class="sub" style="margin:0 auto 20px" lang="en">Ships with HAMSTER HUNTER and the Hamster Buddy app installed. Plug in USB-C and it's ready.</p>
+    <div class="card" style="display:inline-block;padding:18px 28px">
+      <p lang="th" style="color:var(--text)"><b>เปิดรับสั่งซื้อเร็วๆ นี้</b></p>
+      <p lang="en" style="color:var(--text)"><b>Ordering opens soon</b></p>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <h2><small lang="th">ชุมชน</small><small lang="en">Community</small>
+      <span lang="th">ติดตามข่าวสาร</span><span lang="en">Stay in the loop</span></h2>
+    <div class="grid f2">
+      <div class="card"><div class="ico">📖</div>
+        <h3 lang="th">คู่มือ</h3><h3 lang="en">Manual</h3>
+        <p lang="th">วิธีใช้ Hamster Buddy: จับคู่กับ Claude ปุ่ม หน้าจอ และการแก้ปัญหา</p>
+        <p lang="en">How to use Hamster Buddy: pairing with Claude, buttons, screens and troubleshooting.</p>
+        <a class="more" href="https://sowhat0846443335-star.github.io/hamster-buddy/manual.html"><span lang="th">อ่านคู่มือ →</span><span lang="en">Read the manual →</span></a></div>
+      <div class="card"><div class="ico">💬</div>
+        <h3 lang="th">ช่องทางพูดคุย</h3><h3 lang="en">Chat with us</h3>
+        <p lang="th">กลุ่มผู้ใช้และช่องทางติดต่อ เปิดเร็วๆ นี้</p>
+        <p lang="en">A user group and contact channel are coming soon.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>HAMSTER HUNTER · <span lang="th">เครื่องจอพกพาสำหรับคนชอบแฮก</span><span lang="en">a pocket screen for tinkerers</span></p>
+    <p>© 2026 HAMSTER HUNTER</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var nav = document.getElementById('nav'), btn = document.getElementById('menu-btn');
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+      btn.textContent = open ? '×' : '☰';
+    });
+    nav.querySelectorAll('.links a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.textContent = '☰'; btn.setAttribute('aria-expanded', false); });
+    });
+  })();
+</script>
+</body>
+</html>
